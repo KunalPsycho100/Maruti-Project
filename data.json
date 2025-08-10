@@ -1,0 +1,189 @@
+{
+  "mainPage": {
+    "heading": "WIS Training Modules",
+    "categories": [
+      {
+        "id": "as1",
+        "name": "AS1",
+        "lines": [
+          {
+            "id": "as1-line1",
+            "name": "Line1",
+            "wisModules": [
+              {
+                "id": "wis-01",
+                "name": "WIS1",
+                "sheetName": "WIS 1 - Module Name",
+                "pdfLink": "WIS-01.pdf",
+                "videoLink": "WIS-01.mp4",
+                "description": "Description for WIS 12"
+              }
+            ]
+          },
+          {
+            "id": "as1-line2",
+            "name": "Line2",
+            "wisModules": []
+          },
+          {
+            "id": "as1-line3",
+            "name": "Line3",
+            "wisModules": []
+          },
+          {
+            "id": "as1-line4",
+            "name": "Line4",
+            "wisModules": []
+          }
+        ]
+      },
+      {
+        "id": "as2",
+        "name": "AS2",
+        "lines": [
+          {
+            "id": "as2-line1",
+            "name": "Line1",
+            "wisModules": []
+          },
+          {
+            "id": "as2-line2",
+            "name": "Line2",
+            "wisModules": []
+          },
+          {
+            "id": "as2-line3",
+            "name": "Line3",
+            "wisModules": []
+          },
+          {
+            "id": "as2-line4",
+            "name": "Line4",
+            "wisModules": []
+          }
+        ]
+      },
+      {
+        "id": "as3",
+        "name": "AS3",
+        "lines": [
+          {
+            "id": "as3-line1",
+            "name": "Line1",
+            "wisModules": []
+          },
+          {
+            "id": "as3-line2",
+            "name": "Line2",
+            "wisModules": []
+          },
+          {
+            "id": "as3-line3",
+            "name": "Line3",
+            "wisModules": []
+          },
+          {
+            "id": "as3-line4",
+            "name": "Line4",
+            "wisModules": []
+          }
+        ]
+      },
+      {
+        "id": "kesg1",
+        "name": "KESG1",
+        "lines": [
+          {
+            "id": "kesg1-line1",
+            "name": "Line1",
+            "wisModules": [
+              {
+                "id": "wis-05",
+                "name": "WIS5",
+                "sheetName": "WIS 5 - Piston Selection",
+                "pdfLink": "BL-05 PISTON SELECTION.pdf",
+                "videoLink": "Video Project 6.mp4",
+                "description": "Comprehensive guide for selecting the correct piston type based on engine specifications and performance requirements"
+              },
+              {
+                "id": "wis-06",
+                "name": "WIS6",
+                "sheetName": "WIS 6 - RE Scanning",
+                "pdfLink": "BL-06 RE SCANNING.pdf",
+                "videoLink": "Video Project 6.mp4",
+                "description": "Detailed procedures for conducting RE scanning operations, including equipment setup and data analysis techniques"
+              }
+            ]
+          },
+          {
+            "id": "kesg1-line2",
+            "name": "Line2",
+            "wisModules": []
+          },
+          {
+            "id": "kesg1-line3",
+            "name": "Line3",
+            "wisModules": []
+          },
+          {
+            "id": "kesg1-line4",
+            "name": "Line4",
+            "wisModules": []
+          }
+        ]
+      },
+      {
+        "id": "kesg2",
+        "name": "KESG2",
+        "lines": [
+          {
+            "id": "kesg2-line1",
+            "name": "Line1",
+            "wisModules": []
+          },
+          {
+            "id": "kesg2-line2",
+            "name": "Line2",
+            "wisModules": []
+          },
+          {
+            "id": "kesg2-line3",
+            "name": "Line3",
+            "wisModules": []
+          },
+          {
+            "id": "kesg2-line4",
+            "name": "Line4",
+            "wisModules": []
+          }
+        ]
+      },
+      {
+        "id": "kesg3",
+        "name": "KESG3",
+        "lines": [
+          {
+            "id": "kesg3-line1",
+            "name": "Line1",
+            "wisModules": []
+          },
+          {
+            "id": "kesg3-line2",
+            "name": "Line2",
+            "wisModules": []
+          },
+          {
+            "id": "kesg3-line3",
+            "name": "Line3",
+            "wisModules": []
+          },
+          {
+            "id": "kesg3-line4",
+            "name": "Line4",
+            "wisModules": []
+          }
+        ]
+      }
+    ]
+  }
+}
